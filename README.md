@@ -1,45 +1,31 @@
 # obsidian-claw
 
-Workspace-local OpenClaw skill for turning rough text into clean Obsidian notes.
+`obsidian-claw` is a practical OpenClaw skill for turning rough text into clean, structured Obsidian notes.
 
-## What this version does
+## What it does
 
 - Creates Obsidian-ready markdown notes
-- Suggests vault placement
+- Suggests where notes should live in the vault
 - Extracts tasks, entities, and related links
 - Supports update mode for existing notes
-- Stays lightweight and usable even without a dedicated CLI
+- Works well for ideas, meetings, project notes, people notes, and general knowledge capture
 
 ## Default local vault
 
-A starter vault has been prepared at:
+Starter vault path:
 
-`/home/xmood/.openclaw/workspace/obsidian-vault`
+```text
+/home/xmood/.openclaw/workspace/obsidian-vault
+```
 
-This gives the skill a simple default structure for:
-- inbox captures
-- notes
-- people
-- projects
-- meetings
-- reviews
-- templates
+## Main scripts
 
-## Why this fork exists
+- `scripts/create_note.py` — create a note directly in the vault
+- `scripts/import_text.py` — infer note type from raw text and create a note automatically
 
-The upstream repository had a strong concept and documentation, but this workspace version is trimmed into a practical skill that can be used immediately inside OpenClaw.
+## Quick usage
 
-## Main files
-
-- `SKILL.md`
-- `references/vault-structure.md`
-- `references/templates.md`
-- `references/frontmatter.md`
-- `scripts/create_note.py`
-
-## Helper scripts
-
-### 1) Create a note directly
+### Create a note directly
 
 ```bash
 python3 skills/obsidian-claw/scripts/create_note.py \
@@ -48,7 +34,7 @@ python3 skills/obsidian-claw/scripts/create_note.py \
   --tags "project,idea"
 ```
 
-### 2) Import raw text and infer note type
+### Import raw text and infer note type
 
 ```bash
 python3 skills/obsidian-claw/scripts/import_text.py \
@@ -57,7 +43,8 @@ python3 skills/obsidian-claw/scripts/import_text.py \
 
 Use `--dry-run` to preview classification without writing a file.
 
-Supported types:
+## Supported note types
+
 - `inbox`
 - `note`
 - `person`
@@ -65,7 +52,12 @@ Supported types:
 - `meeting`
 - `review`
 
-## GitHub readiness
+## Suggested OpenClaw install locations
 
-This workspace copy is now suitable to become a clean Git repository for your own version of `obsidian-claw`.
-Recommended next step: initialize git, commit, then push to a repository under your account.
+- `~/.openclaw/skills/obsidian-claw`
+- `<workspace>/skills/obsidian-claw`
+
+## Repository
+
+GitHub:
+- <https://github.com/Xmood96/obsidian-claw>

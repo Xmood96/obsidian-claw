@@ -1,0 +1,19 @@
+{
+  "name": "obsidian-claw",
+  "version": "1.0.1",
+  "description": "OpenClaw skill for converting rough text into structured Obsidian notes.",
+  "private": true,
+  "scripts": {
+    "create-note": "python3 scripts/create_note.py",
+    "import-text": "python3 scripts/import_text.py"
+  },
+  "keywords": [
+    "openclaw",
+    "obsidian",
+    "notes",
+    "pkm",
+    "knowledge"
+  ],
+  "author": "Xmood96",
+  "license": "MIT"
+}
